@@ -3,7 +3,7 @@ ThisBuild / organization := "se.olund.hotwire"
 ThisBuild / version      := "0.1.0-SNAPSHOT"
 
 val pekkoV     = "2.0.0"
-val pekkoHttpV = "1.4.2"
+val pekkoHttpV = "2.0.1"
 val jnatsV     = "2.27.0"
 val munitV     = "1.3.6"
 
